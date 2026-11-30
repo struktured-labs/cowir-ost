@@ -52,7 +52,7 @@
 50. Battle - Mushroom  [battle_mushroom]  2:45
 51. Battle - Snake  [battle_snake]  2:40
 52. Battle - Ghost  [battle_ghost]  2:45
-53. Battle - Skeleton  [battle_skeleton]  2:45
+53. Marrow March  [battle_skeleton]  2:26
 54. Battle - Imp  [battle_imp]  2:45
 55. Battle - Goblin  [battle_goblin]  2:45
 56. Battle - Brute  [battle_brute]  2:45
@@ -60,4 +60,40 @@
 58. Battle - New Age Retro Hippie  [battle_new_age_retro_hippie]  2:45
 59. Battle - Skate Punk  [battle_skate_punk]  2:45
 60. Battle - Unassuming Dog  [battle_unassuming_dog]  2:45
-Total: 60 tracks, 163:31
+61. Gnawing Underfoot  [battle_rat]  1:43
+62. Eight Legs, No Mercy  [battle_crawler]  1:36
+63. The Ground Stands Up  [battle_elemental]  3:12
+64. Corrupted Sector  [battle_glitch]  2:56
+65. Oath in Shadow  [battle_dark_knight]  2:15
+66. Footsteps of Stone  [battle_golem]  2:29
+67. Wind-Up Hostility  [battle_automaton]  1:50
+68. Caw of the Wild Suburbs  [battle_spiteful_crow]  1:58
+69. Mandatory Overtime  [battle_factory]  3:08
+70. Unhandled Exception  [battle_malware]  2:48
+71. Nothing Fights Back  [battle_absence]  2:48
+
+-- Boss Themes --
+72. The Ember Wyrm  [boss_dragon_fire]  2:40
+73. The Frozen Sovereign  [boss_dragon_ice]  2:52
+74. The Storm's Edge  [boss_dragon_lightning]  3:05
+75. Or Just A State Change  [boss_dragon_shadow]  2:41
+76. You Are Not On The Docket  [boss_castle_warden]  3:22
+77. A Balance Objection  [boss_calibrant]  2:49
+78. The Verdict Engine  [boss_arbiter_steampunk]  2:32
+79. Catalogued And Shelved  [boss_curator_steampunk]  2:21
+80. The Map Disagrees  [boss_cartographer_wraith]  2:38
+81. Save File Damaged  [boss_corrupted_guardian]  3:15
+82. Between Save States  [boss_time_phantom]  2:20
+83. SCRIPT ERROR  [boss_script_error]  2:30
+84. Fourth-Wall Fencing  [boss_meta_knight]  2:29
+85. One Mistake  [boss_permadeath_reaper]  3:10
+86. No Wasted Motion  [boss_optimization_itself]  2:45
+87. Already Filed  [boss_operator]  2:07
+88. Pencils Down  [boss_examiner]  2:58
+89. Rounding Error  [boss_margin]  3:02
+90. Bones Remember Discipline  [boss_spotlight_fighter_skeleton_knight]  1:55
+91. Grace Under Ordeal  [boss_spotlight_cleric_survive_target]  2:49
+92. Ledger of Traps  [boss_spotlight_rogue_lockward]  3:04
+93. Kaleidoscope, Turning  [boss_spotlight_mage_prismatic_construct]  3:17
+94. The Courtier Who Wouldn't Listen (Yet)  [boss_spotlight_bard_hostile_courtier]  2:15
+Total: 94 tracks, 252:51
